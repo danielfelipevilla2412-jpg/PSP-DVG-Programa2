@@ -1,48 +1,37 @@
 # Postmortem - Programa 2
 
-## 1. Objetivo
-Evaluar las estimaciones, el tiempo, el tamaño,
-los defectos y los resultados de calidad del
-Programa 2 desarrollado mediante PSP1.
+Metodología: PSP1.
 
-## 2. Estimación de tamaño
-- LOC planificadas: 420
-- LOC reales preliminares: 444
-- Diferencia: +24 LOC
-- Desviación: +5,71 %
-- LLOC reportadas: 206
+## Resultados
 
-## 3. Resultados de pruebas
-- Pruebas automatizadas: 9 aprobadas.
-- Pruebas funcionales: 4 aprobadas.
-- Fallos observados en las ejecuciones reportadas: 0.
-- Compilación: exitosa, sin errores ni advertencias.
+| Métrica | Valor |
+|---|---:|
+| LOC estimadas | 420 |
+| LOC reales preliminares | 444 |
+| LLOC | 206 |
+| Diferencia de tamaño | +24 LOC |
+| Desviación | +5,71 % |
+| Tiempo reportado | 237 minutos |
+| Productividad preliminar | 112,4 LOC/h |
 
-## 4. Defectos
-Durante la revisión de código se identificó
-y corrigió un defecto de sintaxis en LocCounter.
+## Pruebas
 
-También se revisó el filtrado de clases anidadas.
+- 9 pruebas automatizadas aprobadas.
+- 4 pruebas funcionales aprobadas.
+- Compilación sin errores ni advertencias.
 
-El total definitivo de defectos debe coincidir
-con el registro de PSP Tracker.
+## Defectos
 
-## 5. Evaluación del proceso
-La planificación y el diseño superaron los tiempos
-estimados. Las pruebas requirieron menos tiempo
-del previsto.
+Se corrigió un defecto de sintaxis en LocCounter y se revisó el conteo de clases anidadas.
 
-La estimación de tamaño fue inferior al resultado
-preliminar en 24 LOC.
+El total de defectos debe verificarse con PSP Tracker.
 
-## 6. Limitaciones
-El conteo LOC fue generado por el propio Programa 2.
-No se realizó una verificación independiente de
-todos los valores obtenidos.
+## Evaluación
 
-Los resultados de pruebas solo acreditan los casos
-efectivamente ejecutados.
+La planificación y el diseño tomaron más tiempo del previsto.
+Las pruebas requirieron menos tiempo.
 
-## 7. Cierre
-Tiempo final: 237 minutos (3 h 57 min).
-Productividad final: 112,4 LOC por hora (444 LOC / 237 minutos).
+El tamaño superó la estimación inicial en 24 LOC.
+
+El conteo fue realizado con el propio Programa 2 y no cuenta con una verificación independiente completa.
+Las métricas deben conciliarse con PSP Tracker.
